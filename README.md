@@ -15,21 +15,3 @@ Rock Paper Scissors Game made using tkinter in python
 3. Open it with either pycharm or any other IDE. <ins>Note:- The libraries like sqlite, tkinter, PIL, random should be downloaded in your pc.</ins>
 4. Run the functions create() and LeaderboardCreate() to create the .db file.
 5. Run the file called LoginSignupForm.py.
-
->  **Additional Information :-** You can change the number of plays in one set by changing the value of variable "turns" <br>
-
-![SNIP](images/turnSC.JPG)
-
-## Screenshots :- 
-![SNIP](images/SignupSC.JPG)<br>
-![SNIP](images/LoginSC.JPG)<br>
-![SNIP](images/WelcomePageSC.JPG)<br>
-![SNIP](images/GameSC.JPG)<br>
-![SNIP](images/LeaderboardSC.JPG)<br>
-![SNIP](images/ResultSC.JPG)<br>
-<br>
-<br>
-
-## **FORK it to USE it** :wink:
-> In case the images don't load check the path of the images in the code.
-> If there is any issue with the availability of library, download it using pip install.
